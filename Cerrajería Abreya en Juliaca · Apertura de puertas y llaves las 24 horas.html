@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cerrajería Abreya en Juliaca · Apertura de puertas y llaves las 24 horas</title>
+<meta name="description" content="Cerrajero en Juliaca: apertura de puertas, copias de llaves, cambio de chapas y llaves de auto. Atención a domicilio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#e8edf0; --surface:#f6f8f9; --ink:#14212e; --muted:#4b5b69;
+  --brass:#b8851f; --brass-ink:#7a5710; --alert:#b93a2b; --line:#c5cfd6;
+  --on-accent:#ffffff;
+  --head:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#16212b; --surface:#1d2a36; --ink:#e9eff3; --muted:#a6b4bf;
+    --brass:#e0aa3e; --brass-ink:#e0aa3e; --alert:#e8604f; --line:#2f4050;
+    --on-accent:#14212e;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#16212b; --surface:#1d2a36; --ink:#e9eff3; --muted:#a6b4bf;
+  --brass:#e0aa3e; --brass-ink:#e0aa3e; --alert:#e8604f; --line:#2f4050;
+  --on-accent:#14212e;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.02;margin:0;letter-spacing:.2px}
+h1{font-size:clamp(46px,9vw,92px)}
+h2{font-size:clamp(32px,5vw,48px);margin-bottom:18px}
+h3{font-size:24px}
+p{margin:0 0 14px;max-width:62ch}
+
+header.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.brand{font-family:var(--head);font-weight:700;font-size:24px;text-decoration:none}
+.btn{display:inline-block;padding:14px 22px;border-radius:6px;font-weight:600;text-decoration:none;font-size:17px;border:2px solid var(--ink)}
+.btn.call{background:var(--alert);border-color:var(--alert);color:#fff}
+.btn.wa{background:transparent;color:var(--ink)}
+.btn:hover{filter:brightness(1.08)}
+
+.hero{position:relative;overflow:hidden;padding:40px 0 64px}
+.hero p.lead{font-size:20px;color:var(--muted);margin-top:22px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.key{position:absolute;right:-90px;top:30px;width:min(560px,90vw);color:var(--brass);opacity:.22;transform:rotate(-14deg);pointer-events:none}
+.hero .wrap{position:relative}
+.hero .state{display:inline-block;margin-bottom:18px;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:15px;font-weight:600}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2f9e5b;margin-right:8px}
+@media (prefers-reduced-motion:no-preference){.dot{animation:pulse 2s ease-in-out infinite}}
+@keyframes pulse{50%{opacity:.35}}
+
+section{padding:56px 0;border-top:1px solid var(--line)}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:1fr;gap:4px;padding:18px 0;border-bottom:1px solid var(--line)}
+.rows li:first-child{border-top:1px solid var(--line)}
+.rows h3{color:var(--ink)}
+.rows p{margin:0;color:var(--muted)}
+@media (min-width:720px){.rows li{grid-template-columns:300px 1fr;gap:28px;align-items:baseline}}
+
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:14px;align-items:start}
+.steps li::before{content:counter(s);font-family:var(--head);font-weight:700;font-size:26px;width:44px;height:44px;border-radius:50%;background:var(--brass);color:var(--on-accent);display:grid;place-items:center}
+.steps strong{display:block;font-size:19px}
+.steps span{color:var(--muted)}
+
+.zones{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:18px 0 0;padding:0}
+.zones li{padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:var(--surface);font-weight:500}
+
+details{border-bottom:1px solid var(--line);padding:16px 0}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin:10px 0 0;color:var(--muted)}
+
+.contact{background:var(--ink);color:var(--bg);border-top:0}
+.contact h2,.contact p{color:var(--bg)}
+.contact .btn.wa{border-color:var(--bg);color:var(--bg)}
+.contact .big{font-family:var(--head);font-weight:700;font-size:clamp(40px,8vw,72px);display:block;margin:6px 0 20px;text-decoration:none}
+footer{padding:22px 0 90px;font-size:15px;color:var(--muted)}
+.note{font-size:14px;color:var(--muted)}
+
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:1px solid var(--line);z-index:20}
+.bar a{flex:1;text-align:center;padding:13px 8px;border-radius:6px;font-weight:600;text-decoration:none}
+.bar .c{background:var(--alert);color:#fff}
+.bar .w{border:2px solid var(--ink)}
+@media (min-width:820px){.bar{display:none}footer{padding-bottom:30px}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#inicio">Cerrajería Abreya</a>
+    <a class="btn call" data-tel href="tel:+51904237874">Llamar ahora</a>
+  </header>
+</div>
+
+<main id="inicio">
+<div class="hero">
+  <svg class="key" viewBox="0 0 600 160" fill="currentColor" aria-hidden="true">
+    <path fill-rule="evenodd" d="M80 10a70 70 0 1 1 0 140a70 70 0 0 1 0-140Zm0 36a34 34 0 1 0 0 68a34 34 0 0 0 0-68Z"/>
+    <rect x="145" y="68" width="430" height="24" rx="4"/>
+    <path d="M470 92h30v40h-30zM520 92h30v58h-30zM420 92h30v28h-30z"/>
+  </svg>
+  <div class="wrap">
+    <span class="state"><span class="dot"></span>Atención las 24 horas en Juliaca</span>
+    <h1>¿Te quedaste fuera?<br>Abrimos sin dañar tu puerta.</h1>
+    <p class="lead">Cerrajeros en Juliaca para casas, tiendas y autos. Te damos el precio por teléfono antes de salir.</p>
+    <div class="cta">
+      <a class="btn call" data-tel href="tel:+51904237874">Llamar ahora</a>
+      <a class="btn wa" data-wa href="https://wa.me/51904237874?text=Hola%2C%20necesito%20un%20cerrajero%20en%20Juliaca">Escribir por WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<section id="servicios"><div class="wrap">
+  <h2>Qué hacemos</h2>
+  <ul class="rows">
+    <li><h3>Apertura de puertas</h3><p>Casas, departamentos, oficinas y locales. Abrimos con técnica, sin romper la chapa cuando es posible.</p></li>
+    <li><h3>Cambio de chapas y cerraduras</h3><p>Instalamos chapas nuevas si perdiste las llaves, te mudaste o quieres más seguridad.</p></li>
+    <li><h3>Copias de llaves</h3><p>Llaves comunes, de seguridad y de multipunto, en el momento.</p></li>
+    <li><h3>Llaves de auto</h3><p>Apertura de vehículos y duplicado de llaves. Consulta por tu marca y modelo.</p></li>
+    <li><h3>Puertas de fierro y candados</h3><p>Reparación de cerrojos, candados y portones metálicos de tiendas y cocheras.</p></li>
+  </ul>
+</div></section>
+
+<section id="proceso"><div class="wrap">
+  <h2>Así trabajamos</h2>
+  <ol class="steps">
+    <li><div><strong>Nos llamas</strong><span>Cuéntanos qué puerta o llave es y en qué zona estás.</span></div></li>
+    <li><div><strong>Te damos el precio</strong><span>Antes de salir sabes cuánto cuesta el servicio.</span></div></li>
+    <li><div><strong>Llegamos a tu dirección</strong><span>Un cerrajero va con las herramientas y repuestos necesarios.</span></div></li>
+    <li><div><strong>Abrimos y pruebas</strong><span>Pagas cuando la puerta abre y la llave funciona bien.</span></div></li>
+  </ol>
+</div></section>
+
+<section id="zonas"><div class="wrap">
+  <h2>Dónde atendemos</h2>
+  <p>Cubrimos toda la ciudad de Juliaca. Si estás en otra zona, llámanos y lo coordinamos.</p>
+  <ul class="zones">
+    <li>Centro</li><li>Santa Catalina</li><li>San Martín</li><li>Mariano Melgar</li><li>Taparachi</li><li>Chullunquiani</li><li>Zona del aeropuerto</li>
+  </ul>
+</div></section>
+
+<section id="preguntas"><div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Atienden de noche y fines de semana?</summary><p>Sí, atendemos las 24 horas, todos los días. Llama o escribe por WhatsApp y te confirmamos el tiempo de llegada.</p></details>
+  <details><summary>¿Cuánto cuesta abrir una puerta?</summary><p>Depende del tipo de chapa y de la hora. Te damos el precio por teléfono antes de ir, sin sorpresas.</p></details>
+  <details><summary>¿Van a dañar mi puerta?</summary><p>Usamos técnicas de apertura sin daño. Solo cambiamos la chapa si es necesario o tú lo pides.</p></details>
+  <details><summary>¿Tengo que demostrar que la casa es mía?</summary><p>Sí. Por seguridad pedimos un documento o una prueba de que vives en el lugar.</p></details>
+</div></section>
+
+<section class="contact" id="contacto"><div class="wrap">
+  <h2>Llámanos ahora</h2>
+  <a class="big" data-tel href="tel:+51904237874">904 237 874</a>
+  <div class="cta">
+    <a class="btn call" data-tel href="tel:+51904237874">Llamar</a>
+    <a class="btn wa" data-wa href="https://wa.me/51904237874?text=Hola%2C%20necesito%20un%20cerrajero%20en%20Juliaca">WhatsApp</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>Cerrajería Abreya · Juliaca, Puno, Perú</p>
+</div></footer>
+
+<nav class="bar" aria-label="Contacto rápido">
+  <a class="c" data-tel href="tel:+51904237874">Llamar</a>
+  <a class="w" data-wa href="https://wa.me/51904237874?text=Hola%2C%20necesito%20un%20cerrajero%20en%20Juliaca">WhatsApp</a>
+</nav>
+</body>
+</html>
